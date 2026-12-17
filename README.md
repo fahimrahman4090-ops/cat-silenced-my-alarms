@@ -11,6 +11,13 @@
 
 > Boss, I'm so sorry—my cat slept on my phone, silenced both alarms, and I woke hugging my work shoes; coffee's on me.
 
+## Why it works
+
+Accountability first ("Boss, I'm so sorry"), then one vivid cause:
+the cat slept on the phone and silenced *both* alarms, so even the
+backup never stood a chance. A visual punchline — waking up hugging
+work shoes — and amends to close: coffee is on the latecomer.
+
 ## Run it
 
 ```sh
@@ -18,8 +25,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the entry above, exactly as shown, to `/output/entry.txt`
-(116 characters; gate limit 180).
+The program validates the entry against the bounty gate (one line,
+116 of 180 characters), writes it exactly as shown to
+`/output/entry.txt`, then reads the file back and compares it byte
+for byte before exiting.
 
 ---
 
